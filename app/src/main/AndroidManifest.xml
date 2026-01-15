@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.p2p.framework.app">
 
     <application
         android:allowBackup="true"
-        android:label="P2P Manager Demo"
+        android:label="WiFi Direct Manager"
         android:theme="@android:style/Theme.DeviceDefault">
         
         <activity
