@@ -17,4 +17,5 @@ rootProject.name = "WiFiDirectManager"
 include(":app")
 include(":library")
 include(":handshake-qr")
-include(":identity") // Add this line
+include(":identity")
+include(":security") // Add this
