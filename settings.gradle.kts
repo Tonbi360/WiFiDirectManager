@@ -1,6 +1,6 @@
 pluginManagement {
     repositories {
-        google() // Move this to the top
+        google()
         mavenCentral()
         gradlePluginPortal()
     }
@@ -8,7 +8,7 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        google() // Move this to the top
+        google()
         mavenCentral()
     }
 }
@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 rootProject.name = "WiFiDirectManager"
 include(":app")
 include(":library")
+include(":handshake-qr") // Add this line
