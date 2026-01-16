@@ -28,4 +28,6 @@ android {
 
 dependencies {
     implementation(project(":library"))
+    implementation(project(":handshake-qr")) 
+    implementation(project(":identity"))// Add this
 }

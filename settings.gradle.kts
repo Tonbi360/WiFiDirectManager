@@ -16,4 +16,5 @@ dependencyResolutionManagement {
 rootProject.name = "WiFiDirectManager"
 include(":app")
 include(":library")
-include(":handshake-qr") // Add this line
+include(":handshake-qr")
+include(":identity") // Add this line
